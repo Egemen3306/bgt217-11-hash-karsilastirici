@@ -1,0 +1,33 @@
+{
+  "ogrenci_no": "250401020",
+  "zaman_damgasi": "2026-12-26T19:56:47.700436+00:00",
+  "parca_boyutu": 4116,
+  "genel_durum": "bütünlük korunmuş",
+  "dosya_1": {
+    "dosya_yolu": "a.txt",
+    "boyut_bayt": 23,
+    "md5": "8262b31eb56255e3b49d4625f9bc209b",
+    "sha1": "f3988a2627aa7d72bebedefc2d5fbcaef59a69d7",
+    "sha256": "d2ef7771273f89590d24a41fdb7e07e82809da3491f95d105ab9ada6b25b97b4"
+  },
+  "dosya_2": {
+    "dosya_yolu": "b.txt",
+    "boyut_bayt": 23,
+    "md5": "8262b31eb56255e3b49d4625f9bc209b",
+    "sha1": "f3988a2627aa7d72bebedefc2d5fbcaef59a69d7",
+    "sha256": "d2ef7771273f89590d24a41fdb7e07e82809da3491f95d105ab9ada6b25b97b4"
+  },
+  "bulgular": [
+    {
+      "tur": "dosya_butunlugu",
+      "durum": "bütünlük korunmuş",
+      "algoritma_eslesmeleri": {
+        "md5": true,
+        "sha1": true,
+        "sha256": true
+      },
+      "severity": "Low",
+      "oneri": "MD5, SHA1 ve SHA256 ozetleri birebir eslesmektedir; ek mudahale gerekmez, referans ozet kaydini saklayin."
+    }
+  ]
+}
