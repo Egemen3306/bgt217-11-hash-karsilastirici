@@ -1,0 +1,1 @@
+BGT 217 11. Konu Hash Karsilastirici. Varsayilan parca boyutu: 4116 bayt.
